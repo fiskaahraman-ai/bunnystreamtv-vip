@@ -1,0 +1,12 @@
+const base = { width: 22, height: 22, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.7, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true, focusable: false };
+export const IcChat = (p) => (<svg {...base} {...p}><path d="M20.5 11.8a8.2 8.2 0 0 1-12 7.3L3.5 20.5l1.4-4.8a8.2 8.2 0 1 1 15.6-3.9Z" /><path d="M9 9.2c.3 2 1.9 3.6 4 4.2l1-1.1 1.7.7-.2 1.2c-.2.5-.7.8-1.4.7-3-.4-5.4-2.8-5.8-5.8 0-.7.3-1.2.8-1.4l1.2-.2.7 1.7L9 9.2Z" /></svg>);
+export const IcGo = (p) => (<svg {...base} {...p}><path d="M4 12h15M13 6l6 6-6 6" /></svg>);
+export const IcTick = (p) => (<svg {...base} {...p}><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>);
+export const IcMenu = (p) => (<svg {...base} {...p}><path d="M4 8h16M4 16h16" /></svg>);
+export const IcX = (p) => (<svg {...base} {...p}><path d="M6 6l12 12M18 6 6 18" /></svg>);
+export const IcSport = (p) => (<svg {...base} {...p}><circle cx="12" cy="12" r="9" /><path d="m12 7 4 3-1.5 4.5h-5L8 10l4-3Z" /></svg>);
+export const IcMovie = (p) => (<svg {...base} {...p}><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m10 9.5 5 2.5-5 2.5v-5Z" /></svg>);
+export const IcSeries = (p) => (<svg {...base} {...p}><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>);
+export const IcKids = (p) => (<svg {...base} {...p}><circle cx="12" cy="8" r="3.5" /><path d="M5 20c.8-3.6 3.4-5.5 7-5.5s6.2 1.9 7 5.5" /></svg>);
+export const IcNews = (p) => (<svg {...base} {...p}><rect x="4" y="4" width="16" height="16" rx="2" /><path d="M8 9h8M8 13h8M8 17h5" /></svg>);
+export const IcWorld = (p) => (<svg {...base} {...p}><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" /></svg>);

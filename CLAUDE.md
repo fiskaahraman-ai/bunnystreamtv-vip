@@ -48,3 +48,12 @@
 - **CTA style:** Direct and calm: "See the price list", "Ask a question first"; never more than one CTA per section
 - **Snippet flavour:** Refund-led and clarity-led ("4K IPTV Provider with a 5-Day Refund", "one clear price list")
 - **Visual mood:** Calm premium night: deep plum, mint/lilac, Plus Jakarta Sans + Figtree, no-image hero
+
+## Dec 21 2026 focus keyword fix
+Owner request (FOCUS-KEYWORD-RULES.md, MARKETING-DNA.md §6). Before/after titles and H1s: BEFORE-AFTER.md.
+- Title pattern of this site: focus keyword first + a precision hook (exact step count, minutes, item count) + " · BunnyStream TV" at the end. Every title is 50-60 characters. About and contact (no focus keyword) follow the same shape with their own wording.
+- No focus keyword was changed (all 24 keyword-map.md phrases read naturally).
+- Placements fixed on every page: an H2 with the keyword or a close variant, the keyword once in the closing section (Closer text or last paragraph; the setup guides get it from the template in src/app/setup/[device]/page.js), 4 to 6 exact uses, and 2+ contextual inbound anchors (one exact at most, the rest reordered phrases or the row's secondary keywords; listed in internal-links.md).
+- H1s rewritten where they matched other sites: about, blog, contact, features, free-trial, reseller, and the Android phone, Android TV, Firestick, LG TV and MAG guides. Metas rewritten: contact, devices, reseller, iPhone, LG TV (all 140-158).
+- snippets.md updated (chosen row plus the previous brand-first title or meta as the runner-up). `updated` dates set to 2026-12-21 on every indexable page, guide and post (policy pages unchanged), site.updated too, so the sitemap lastmod follows.
+- Nothing committed or pushed: the owner reviews BEFORE-AFTER.md first.

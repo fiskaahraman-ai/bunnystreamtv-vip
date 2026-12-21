@@ -3,10 +3,10 @@
 export const guides = [
   {
     key: 'firestick',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'Firestick and Fire TV',
     kwTitle: 'IPTV Firestick setup',
-    h1: 'IPTV Firestick setup with Downloader, step by step',
+    h1: 'IPTV Firestick setup: Downloader, a player and your login',
     lead: 'Plan on fifteen minutes for this IPTV Firestick setup. You add Downloader, switch on installs from it, put a player on the stick and key in the login BunnyStream TV sent you. It works the same on a Fire TV Stick, a Cube or a Fire TV set.',
     need: [
       'A Fire TV stick, cube or television on Wi-Fi, with 500 MB of free storage',
@@ -31,10 +31,10 @@ export const guides = [
   },
   {
     key: 'android-tv',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'Android TV and Google TV',
     kwTitle: 'IPTV Android TV setup',
-    h1: 'IPTV Android TV setup: Google TV, Shield and boxes',
+    h1: 'IPTV Android TV setup: Play Store, Xtream login, five steps',
     lead: 'This IPTV Android TV setup works on Google TV sets, Nvidia Shield and most Android TV boxes. You install a player from the Google Play Store, add your Xtream Codes login and wait for the lists. Allow about ten minutes.',
     need: [
       'A TV or box running Android TV or Google TV, with a Google account added',
@@ -58,7 +58,7 @@ export const guides = [
   },
   {
     key: 'samsung-tv',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'Samsung TV',
     kwTitle: 'IPTV Samsung TV setup',
     h1: 'IPTV Samsung TV setup on Tizen: find a player and add your link',
@@ -85,10 +85,10 @@ export const guides = [
   },
   {
     key: 'lg-tv',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'LG TV',
     kwTitle: 'IPTV LG TV setup',
-    h1: 'IPTV LG TV setup on webOS, from the LG Content Store',
+    h1: 'IPTV LG TV setup: webOS, the Content Store and a playlist',
     lead: 'This IPTV LG TV setup covers LG Smart TVs on webOS. You install a player from the LG Content Store, add your M3U link or Xtream login and test one channel. Players listed vary by model year and region.',
     need: [
       'An LG Smart TV on the internet, signed in to an LG account',
@@ -111,7 +111,7 @@ export const guides = [
   },
   {
     key: 'apple-tv',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'Apple TV',
     kwTitle: 'IPTV Apple TV setup',
     h1: 'IPTV Apple TV setup on tvOS with the Siri Remote',
@@ -137,10 +137,10 @@ export const guides = [
   },
   {
     key: 'mag-box',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'MAG box',
     kwTitle: 'IPTV MAG box setup',
-    h1: 'IPTV MAG box setup with a portal URL and your MAC address',
+    h1: 'IPTV MAG box setup in five steps, from sticker to portal',
     lead: 'This IPTV MAG box setup works on MAG 322, MAG 420 and similar boxes. You send us the MAC address printed on the box, enter the portal URL we give you in the System settings and restart. Nothing needs installing.',
     need: [
       'A MAG box connected by HDMI and by cable or Wi-Fi',
@@ -163,7 +163,7 @@ export const guides = [
   },
   {
     key: 'iphone',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'iPhone and iPad',
     kwTitle: 'IPTV iPhone setup',
     h1: 'IPTV iPhone setup for iPhone and iPad in five minutes',
@@ -189,10 +189,10 @@ export const guides = [
   },
   {
     key: 'android-phone',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'Android phone and tablet',
     kwTitle: 'IPTV Android phone setup',
-    h1: 'IPTV Android phone setup for phones and tablets',
+    h1: 'IPTV Android phone setup: Play Store player, login, then Cast',
     lead: 'This IPTV Android phone setup works on phones and tablets from the Play Store. You install a player, add your Xtream Codes login or M3U link and play. To see it on a TV, use the Cast button with a Chromecast or a TV that supports casting.',
     need: [
       'An Android phone or tablet on Wi-Fi, signed in to Google Play',
@@ -215,7 +215,7 @@ export const guides = [
   },
   {
     key: 'windows-pc',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'Windows PC',
     kwTitle: 'IPTV Windows PC setup',
     h1: 'IPTV Windows PC setup with VLC or a player app',
@@ -241,7 +241,7 @@ export const guides = [
   },
   {
     key: 'mac',
-    updated: '2026-12-18',
+    updated: '2026-12-21',
     device: 'Mac',
     kwTitle: 'IPTV Mac setup',
     h1: 'IPTV Mac setup on macOS with VLC or a player app',

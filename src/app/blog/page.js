@@ -17,10 +17,11 @@ export default function BlogIndex() {
       <JsonLd data={data} />
       <PageTop
         trail={trail}
-        h1="IPTV tips from the BunnyStream TV support team"
+        h1="IPTV tips from BunnyStream TV: data, VPNs and provider checks"
         lead="These IPTV tips answer three questions our support team gets again and again: how much data a stream uses, whether a VPN is worth having, and how to test an IPTV provider before paying. Each article has a table you can use with your own setup."
       />
       <Band>
+        <h2>Three IPTV tips, each with a table or a test</h2>
         <div className="bz-journal">
           {posts.map((p) => (
             <Link key={p.slug} className="bz-jrow" href={`/blog/${p.slug}/`}>
@@ -32,8 +33,8 @@ export default function BlogIndex() {
         </div>
       </Band>
       <Closer
-        title="A question the articles do not answer?"
-        text="Ask on WhatsApp, or read the [setup guides](/setup/) for your device."
+        title="A question the IPTV tips do not answer?"
+        text="Ask on WhatsApp, or read the [setup guides](/setup/) for your device if you want more IPTV tips for one TV."
         waText="Hello BunnyStream TV, I have a question: "
         waLabel="Ask the support team"
         href="/setup/"

@@ -24,7 +24,7 @@ const provider = [
   ['Price per month', 'From $5.75, written next to every plan', '[IPTV prices](/pricing/)'],
   ['A trial before you pay', 'Free trial on request, with a test list', '[IPTV free trial](/free-trial/)'],
   ['Refund terms in plain words', '5 days for unresolved technical faults', '[Refund policy](/refund-policy/)'],
-  ['Which devices work', 'A table of ten device types and their logins', '[Compatible devices](/devices/)'],
+  ['Which devices work', 'A table of ten device types and their logins', '[IPTV compatible devices](/devices/)'],
   ['What is in the line-up', 'Six channel groups and 200,000+ on-demand titles', '[Channel list](/channels/)'],
   ['Who answers when it breaks', 'A support team on WhatsApp, 24/7', '[Troubleshooting](/support/)'],
 ];
@@ -32,7 +32,7 @@ const provider = [
 const steps = [
   { title: 'Pick a plan', body: 'Decide on a length (3, 6 or 12 months) and a screen count, then message your order to us on WhatsApp.' },
   { title: 'Get your login', body: 'Your login arrives as the type your device uses: Xtream Codes details (server, username, password), an M3U link, or the portal address a MAG box needs.' },
-  { title: 'Install a player', body: 'Open the [setup guide for your device](/setup/) and follow its menu names.' },
+  { title: 'Install a player', body: 'Read [how to set up IPTV on your device](/setup/) and follow its menu names.' },
   { title: 'Test and watch', body: 'Channels load first, then on-demand titles, then the guide. Start with the group you watch most.' },
 ];
 
@@ -84,7 +84,7 @@ export default function Home() {
       <Band tone="alt">
         <BandHead title="What an IPTV provider should show you before you pay" intro="Six things you can check in a few minutes, and exactly where we show each one." />
         <DataTable caption="What to check, what BunnyStream TV shows, and where" head={['Check', 'What we show', 'Where to read it']} rows={provider} />
-        <p>{rich('Comparing several sellers? The article on [how to choose an IPTV provider](/blog/how-to-choose-an-iptv-provider/) turns this table into a seven-point test you can run in any trial.')}</p>
+        <p>{rich('Comparing several sellers? The [IPTV provider checklist](/blog/how-to-choose-an-iptv-provider/) turns this table into a seven-point test you can run in any trial.')}</p>
       </Band>
 
       <Band>

@@ -57,7 +57,7 @@ export default async function GuidePage({ params }) {
       </Band>
       <Closer
         title={`Need a hand with ${g.device}?`}
-        text="Tell us the model and the step where you stopped. A person answers on WhatsApp whatever the hour."
+        text={`If this ${g.kwTitle} stops at a step, tell us the model and the step where you stopped. A person answers on WhatsApp whatever the hour.`}
         waText={`Hello BunnyStream TV, I need help with setup on ${g.device}. I am at step: `}
         waLabel="Get setup help"
       />

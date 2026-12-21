@@ -25,7 +25,7 @@ export const pages = {
               ['International', 'Channels in many languages and regions', 'Homes that watch in more than one language'],
             ],
           },
-          { t: 'p', x: 'Behind the live groups sits an on-demand library of 200,000+ movies and series. It is separate from the channels, so a film you start does not need to match a broadcast time. The [full list of what is included](/features/) shows how the library, the TV guide and the logins fit together.' },
+          { t: 'p', x: 'Behind the live groups sits an on-demand library of 200,000+ movies and series. It is separate from the channels, so a film you start does not need to match a broadcast time. The [IPTV features that every plan holds](/features/) shows how the library, the TV guide and the logins fit together.' },
         ],
       },
       {
@@ -45,24 +45,24 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'Look for your own channels first', text: 'A trial login lets you search the list on your own TV. Or read the [plan prices](/pricing/) when you are ready.', waText: 'Hello BunnyStream TV, I would like a free trial to check the channel list. My device is: ', waLabel: 'Ask for a trial' },
+    cta: { title: 'Look for your own channels first', text: 'A trial login lets you search the IPTV channel list on your own TV. Or read the [plan prices](/pricing/) when you are ready.', waText: 'Hello BunnyStream TV, I would like a free trial to check the channel list. My device is: ', waLabel: 'Ask for a trial' },
   },
 
   features: {
     meta: 'features',
     crumbs: [home, { label: 'Features', href: '/features/' }],
-    h1: 'IPTV features: what every BunnyStream TV plan includes',
+    h1: 'IPTV features, listed: nine things every BunnyStream TV plan holds',
     lead: 'These IPTV features come with every plan, whether you buy 3, 6 or 12 months and whichever screen count you choose. Only the length and the number of screens change the price; the line-up and the tools below stay the same.',
     sections: [
       {
         blocks: [
-          { t: 'h2', x: 'Included in every plan' },
+          { t: 'h2', x: 'IPTV features included in every plan' },
           {
             t: 'table',
             caption: 'IPTV features in every BunnyStream TV plan',
             head: ['Feature', 'What you get', 'Where you notice it'],
             rows: [
-              ['Live channels', '40,000+ channels in six groups', 'The [channel list](/channels/) in your player'],
+              ['Live channels', '40,000+ channels in six groups', 'The [list of IPTV channels](/channels/) in your player'],
               ['On demand', '200,000+ movies and series', 'The Movies and Series tabs'],
               ['Picture quality', '4K and Full HD streams', 'A source that offers 4K plays in 4K on a screen and a connection that can take it'],
               ['TV guide', 'EPG programme grid for live channels', 'The guide screen, after the first load'],
@@ -81,7 +81,7 @@ export const pages = {
           { t: 'h2', x: 'What a plan does not include' },
           { t: 'ul', items: [
             'No player app. The subscription gives you a login; you install a player on each device, and the [device guides](/setup/) name the menus.',
-            'No 1-month or 24-month plan. We sell 3, 6 and 12 months only, so every [price](/pricing/) belongs to one of those three.',
+            'No 1-month or 24-month plan. We sell 3, 6 and 12 months only, so every [IPTV plan price](/pricing/) belongs to one of those three.',
             'No screens beyond the number you buy. One, two or three screens can play at the same moment.',
             'No promise about your own internet. A 4K stream needs a faster line and more data than Full HD (the [data per hour table](/blog/how-much-data-does-iptv-use/) has the figures), and a weak Wi-Fi signal cannot be fixed from our side.',
           ] },
@@ -90,7 +90,7 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'See the plans behind these features', text: 'Plans differ only in length and screens. Compare [the prices per month](/pricing/) or test first.', waText: 'Hello BunnyStream TV, I have a question about the features: ', waLabel: 'Ask about a feature', href: '/pricing/', hrefLabel: 'see the prices' },
+    cta: { title: 'See the plans behind these IPTV features', text: 'Plans differ only in length and screens. Compare [the prices per month](/pricing/) or test first.', waText: 'Hello BunnyStream TV, I have a question about the features: ', waLabel: 'Ask about a feature', href: '/pricing/', hrefLabel: 'see the prices' },
   },
 
   devices: {
@@ -102,22 +102,22 @@ export const pages = {
       {
         narrow: false,
         blocks: [
-          { t: 'h2', x: 'Compatibility table' },
+          { t: 'h2', x: 'IPTV compatible devices at a glance' },
           {
             t: 'table',
             caption: 'Device, player route, login and guide',
             head: ['Device', 'How you get a player', 'Login that fits', 'Guide'],
             rows: [
-              ['Firestick and Fire TV', 'Downloader, then a player app', 'Xtream Codes or M3U', '[Firestick guide](/setup/iptv-firestick/)'],
-              ['Android TV and Google TV', 'Google Play Store', 'Xtream Codes or M3U', '[Android TV guide](/setup/iptv-android-tv/)'],
-              ['Samsung TV (Tizen)', 'Apps panel, if a player is listed for your model', 'M3U link or Xtream Codes', '[Samsung guide](/setup/iptv-samsung-tv/)'],
-              ['LG TV (webOS)', 'LG Content Store', 'M3U link or Xtream Codes', '[LG guide](/setup/iptv-lg-tv/)'],
-              ['Apple TV (tvOS)', 'App Store', 'Xtream Codes or M3U', '[Apple TV guide](/setup/iptv-apple-tv/)'],
-              ['MAG box', 'Built-in portal', 'Portal URL and MAC address', '[MAG guide](/setup/iptv-mag-box/)'],
-              ['iPhone and iPad', 'App Store', 'Xtream Codes or M3U', '[iPhone guide](/setup/iptv-iphone/)'],
-              ['Android phone and tablet', 'Google Play Store', 'Xtream Codes or M3U', '[Android phone guide](/setup/iptv-android-phone/)'],
-              ['Windows PC', 'A desktop player app', 'M3U link or Xtream Codes', '[Windows guide](/setup/iptv-windows-pc/)'],
-              ['Mac', 'A desktop player app', 'M3U link or Xtream Codes', '[Mac guide](/setup/iptv-mac/)'],
+              ['Firestick and Fire TV', 'Downloader, then a player app', 'Xtream Codes or M3U', '[Fire TV Stick guide](/setup/iptv-firestick/)'],
+              ['Android TV and Google TV', 'Google Play Store', 'Xtream Codes or M3U', '[Google TV and Shield guide](/setup/iptv-android-tv/)'],
+              ['Samsung TV (Tizen)', 'Apps panel, if a player is listed for your model', 'M3U link or Xtream Codes', '[Tizen player guide](/setup/iptv-samsung-tv/)'],
+              ['LG TV (webOS)', 'LG Content Store', 'M3U link or Xtream Codes', '[webOS player guide](/setup/iptv-lg-tv/)'],
+              ['Apple TV (tvOS)', 'App Store', 'Xtream Codes or M3U', '[tvOS player guide](/setup/iptv-apple-tv/)'],
+              ['MAG box', 'Built-in portal', 'Portal URL and MAC address', '[MAG portal URL guide](/setup/iptv-mag-box/)'],
+              ['iPhone and iPad', 'App Store', 'Xtream Codes or M3U', '[iPhone and iPad guide](/setup/iptv-iphone/)'],
+              ['Android phone and tablet', 'Google Play Store', 'Xtream Codes or M3U', '[Android tablet and phone guide](/setup/iptv-android-phone/)'],
+              ['Windows PC', 'A desktop player app', 'M3U link or Xtream Codes', '[Windows player app guide](/setup/iptv-windows-pc/)'],
+              ['Mac', 'A desktop player app', 'M3U link or Xtream Codes', '[macOS player guide](/setup/iptv-mac/)'],
             ],
           },
         ],
@@ -135,7 +135,7 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'Not sure your device will work?', text: 'Write the model number to us on WhatsApp and we name the route that fits, or follow the [setup steps](/setup/) for the closest device.', waText: 'Hello BunnyStream TV, can you check if my device works? The model is: ', waLabel: 'Check my device' },
+    cta: { title: 'Not sure your device will work?', text: 'Write the model number to us on WhatsApp and we name the route that fits it among the IPTV compatible devices, or follow the [setup steps](/setup/) for the closest device.', waText: 'Hello BunnyStream TV, can you check if my device works? The model is: ', waLabel: 'Check my device' },
   },
 
   setup: {
@@ -175,18 +175,18 @@ export const pages = {
       {
         alt: true,
         blocks: [
-          { t: 'h2', x: 'The same four steps on every device' },
+          { t: 'h2', x: 'How to set up IPTV: the same four steps on every device' },
           { t: 'steps', items: [
             { title: 'Install a player app', body: 'The route differs (store, Downloader, built-in portal) but the aim is the same: an app that can read an IPTV login.' },
             { title: 'Add the login', body: 'Choose the Xtream Codes option, or paste the M3U link. Copy the details exactly; one trailing space makes the login fail.' },
             { title: 'Wait for the first load', body: 'Channels appear first, then on-demand titles, then the guide. The guide can take a few minutes the first time.' },
-            { title: 'Open a channel and test', body: 'Check picture and sound on one live channel and one on-demand title before you close the app. If something fails, the [fix table by symptom](/support/) points to the cause.' },
+            { title: 'Open a channel and test', body: 'Check picture and sound on one live channel and one on-demand title before you close the app. If something fails, the [troubleshooting table for IPTV](/support/) points to the cause.' },
           ] },
           { t: 'p', x: 'Still comparing devices? The [compatibility table](/devices/) says which ones need a player route you may not have.' },
         ],
       },
     ],
-    cta: { title: 'Stuck on a step?', text: 'Tell us the device and the step on WhatsApp. If you have no login yet, [request a trial](/free-trial/) first.', waText: 'Hello BunnyStream TV, I need help with setup. My device is: ', waLabel: 'Get setup help' },
+    cta: { title: 'Stuck on a step?', text: 'Not sure how to set up IPTV on your model? Tell us the device and the step on WhatsApp. If you have no login yet, [request a trial](/free-trial/) first.', waText: 'Hello BunnyStream TV, I need help with setup. My device is: ', waLabel: 'Get setup help' },
   },
 
   support: {
@@ -198,7 +198,7 @@ export const pages = {
       {
         narrow: false,
         blocks: [
-          { t: 'h2', x: 'Fault, fix and when the 5-day refund applies' },
+          { t: 'h2', x: 'IPTV troubleshooting table: fault, fix and when the refund applies' },
           {
             t: 'table',
             caption: 'Common IPTV faults and what usually clears them',
@@ -209,7 +209,7 @@ export const pages = {
               ['Black screen and no sound on every channel', 'The login expired or the device is offline', 'Open any website on the same device. If it loads, message support with the time.', 'We check the login and that the server answers. Applies if the server fails for your login and support cannot clear it within 5 days.'],
               ['Channel list is empty', 'The playlist did not finish loading', 'Refresh the playlist from the player\'s settings and wait a few minutes before judging it.', 'We refresh the playlist from our side and resend the link. Applies if the list stays empty after a fresh link.'],
               ['TV guide is empty or shows the wrong time', 'Guide data not loaded, or a time zone offset', 'Refresh the guide, then set the player\'s guide time shift in its settings.', 'We confirm the guide link and the time shift for your region. Not a refund case alone, because the guide is an extra to the channels.'],
-              ['Stream stalls in the evening only', 'Busy Wi-Fi or a busy line', 'Move the device to a cable, or pause other devices for ten minutes and compare. Heavy picture settings add up too; see [how much data IPTV uses](/blog/how-much-data-does-iptv-use/).', 'We ask for two timed tests, one on a cable and one on Wi-Fi. Applies only if the cable test also stalls and support cannot clear it.'],
+              ['Stream stalls in the evening only', 'Busy Wi-Fi or a busy line', 'Move the device to a cable, or pause other devices for ten minutes and compare. Heavy picture settings add up too; see [how much data IPTV uses](/blog/how-much-data-does-iptv-use/). A VPN can slow a line too; [VPN and IPTV speed](/blog/do-you-need-a-vpn-for-iptv/) has a test.', 'We ask for two timed tests, one on a cable and one on Wi-Fi. Applies only if the cable test also stalls and support cannot clear it.'],
               ['App not installed on a Firestick', 'Not enough storage', 'Free space in Settings, My Fire TV, About, Storage, then install again.', 'We name a player that fits the storage you have. Not a refund case: the cause is the stick, not the service.'],
               ['Works on one screen, not on another', 'More screens playing than the plan covers', 'Stop one stream. See the [plans by screens](/pricing/).', 'We check how many screens your plan covers. Not a refund case: it is the screen limit of the plan.'],
             ],
@@ -227,7 +227,7 @@ export const pages = {
             'The result of the fix you tried from the table.',
           ] },
           { t: 'h2', x: 'The refund window' },
-          { t: 'p', x: 'Not sure what to write? The [contact page](/contact/) lists what to put in a first message. A technical fault that stays unresolved after you have worked with support is covered by the 5-day refund window. The [refund policy](/refund-policy/) says what we need from you. Setup problems are also covered step by step in the [device guides](/setup/).' },
+          { t: 'p', x: 'Not sure what to write? The [contact page](/contact/) lists what to put in a first message. A technical fault that stays unresolved after IPTV troubleshooting with support is covered by the 5-day refund window. The [refund policy](/refund-policy/) says what we need from you. Setup problems are also covered step by step in the [device guides](/setup/).' },
         ],
       },
     ],
@@ -237,7 +237,7 @@ export const pages = {
   'free-trial': {
     meta: 'freeTrial',
     crumbs: [home, { label: 'Free trial', href: '/free-trial/' }],
-    h1: 'IPTV free trial: how to ask for one and what to test',
+    h1: 'IPTV free trial: ask on WhatsApp, then run seven checks',
     lead: 'An IPTV free trial lets you try BunnyStream TV on your own device before any payment. You ask on WhatsApp, receive a login and run a short test list in the evening, when streams are under most load. The checklist below is the part most trial pages leave out.',
     sections: [
       {
@@ -246,7 +246,7 @@ export const pages = {
           { t: 'steps', items: [
             { title: 'Message us on WhatsApp', body: 'Tell us your device, your country and whether you plan one, two or three screens. The button on this page opens the chat with the first line already written.' },
             { title: 'Receive a trial login', body: 'The reply holds your trial login: server address, username and password for most players, an M3U link for others, or a portal address if you own a MAG box. It also names the day the login stops.' },
-            { title: 'Install a player', body: 'Follow the [setup guide for your device](/setup/). Allow a quarter of an hour on a TV.' },
+            { title: 'Install a player', body: 'Follow the [IPTV setup guide for your device](/setup/). Allow a quarter of an hour on a TV.' },
             { title: 'Run the test list below', body: 'Do it at the hour you normally watch, not at noon.' },
           ] },
         ],
@@ -271,22 +271,22 @@ export const pages = {
           },
           { t: 'p', x: 'Write the results down. If every row is good, the [prices per screen](/pricing/) are the next step. If one fails, send that row to support first; a fault that appears in a trial is the easiest kind to fix.' },
           { t: 'h2', x: 'After the trial' },
-          { t: 'p', x: 'Choose a plan length on the [pricing page](/pricing/), or read the article on [how to choose an IPTV provider](/blog/how-to-choose-an-iptv-provider/) to compare us with any other seller you are testing.' },
+          { t: 'p', x: 'Choose a plan length on the [pricing page](/pricing/), or read the [IPTV provider checklist](/blog/how-to-choose-an-iptv-provider/) to compare us with any other seller you are testing.' },
         ],
       },
     ],
-    cta: { title: 'Ask for your trial login', text: 'One message with your device is enough. Support replies at any hour.', waText: 'Hello BunnyStream TV, I would like a free trial. My device is: ', waLabel: 'Ask for a free trial' },
+    cta: { title: 'Ask for your trial login', text: 'One message with your device is enough to start an IPTV free trial. Support replies at any hour.', waText: 'Hello BunnyStream TV, I would like a free trial. My device is: ', waLabel: 'Ask for a free trial' },
   },
 
   reseller: {
     meta: 'reseller',
     crumbs: [home, { label: 'Reseller', href: '/reseller/' }],
-    h1: 'IPTV reseller panel: credits for your own clients',
+    h1: 'IPTV reseller panel: count your credits before you buy a pack',
     lead: 'The BunnyStream TV IPTV reseller panel works on credits. One credit covers one month on one client connection, and credits are sold in packs from 120 to 600 for $399 to $1,999. This page shows how to count the credits you need.',
     sections: [
       {
         blocks: [
-          { t: 'h2', x: 'How reseller credits work' },
+          { t: 'h2', x: 'How the IPTV reseller panel counts credits' },
           { t: 'p', x: 'You buy a pack, then spend credits on the clients you set up. A client who takes three months on one screen uses three credits. A client with two screens for a year uses twenty-four credits. Credits are the unit; we do not tell you what to charge your clients.' },
           { t: 'p', x: 'Both ends of the range work out to about $3.33 a credit: $399 for 120 credits and $1,999 for 600 credits.' },
           {
@@ -315,7 +315,7 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'Talk to us about credits', text: 'Say how many clients you expect and which devices they own.', waText: 'Hello BunnyStream TV, I would like to know more about the reseller credit packs: ', waLabel: 'Ask about credits' },
+    cta: { title: 'Talk to us about credits', text: 'Say how many clients you expect and which devices they own, and we size the IPTV reseller panel pack to match.', waText: 'Hello BunnyStream TV, I would like to know more about the reseller credit packs: ', waLabel: 'Ask about credits' },
   },
 
   faq: {
@@ -326,6 +326,7 @@ export const pages = {
     sections: [
       {
         blocks: [
+          { t: 'h2', x: 'Ten IPTV questions and answers before you order' },
           { t: 'faq', items: [
             { q: 'How much does BunnyStream TV cost?', a: 'A single screen is $35 for 3 months, $49 for 6 and $69 for 12; dividing the longest plan by 12 gives our lowest rate, $5.75 a month. [Two and three screens](/pricing/) are on the pricing page.' },
             { q: 'Can I try it before I pay?', a: 'Yes. A trial login is sent on request through WhatsApp; the [test list](/free-trial/) says what to check.' },
@@ -334,20 +335,20 @@ export const pages = {
             { q: 'Which devices work?', a: 'It runs on anything that can install a player: Firestick and Fire TV, Android TV, Samsung and LG sets, Apple TV, MAG boxes, phones, tablets and computers. See which login each takes in the [device table](/devices/).' },
             { q: 'Do you give a refund?', a: 'A 5-day window covers technical faults that stay unresolved after support has worked on them. Read the [refund policy](/refund-policy/) for what we need.' },
             { q: 'What is the difference between Xtream Codes and M3U?', a: 'Xtream Codes is a server address with a username and password; M3U is one playlist link. Xtream Codes loads the guide together with the channels in most players. The [features page](/features/) has the comparison.' },
-            { q: 'What if a channel stops working?', a: 'Try the [symptom table](/support/) first, then message support with the channel and the time. Support answers on WhatsApp at any hour.' },
-            { q: 'Do you sell reseller credits?', a: 'Yes, in packs of 120 to 600 credits. See the [reseller page](/reseller/) for the maths.' },
+            { q: 'What if a channel stops working?', a: 'Try the [IPTV troubleshooting table](/support/) first, then message support with the channel and the time. Support answers on WhatsApp at any hour.' },
+            { q: 'Do you sell reseller credits?', a: 'Yes, in packs of 120 to 600 credits. See the [IPTV reseller panel](/reseller/) for the maths.' },
             { q: 'Which countries do you serve?', a: 'The USA, Canada and Europe.' },
           ] },
         ],
       },
     ],
-    cta: { title: 'Question not here?', text: 'Ask on WhatsApp and a person replies, see the [contact page](/contact/), or read [about the service](/about/).', waText: 'Hello BunnyStream TV, I have a question: ', waLabel: 'Ask a question' },
+    cta: { title: 'Question not here?', text: 'More IPTV questions and answers? Ask on WhatsApp and a person replies, see the [contact page](/contact/), or read [about the service](/about/).', waText: 'Hello BunnyStream TV, I have a question: ', waLabel: 'Ask a question' },
   },
 
   about: {
     meta: 'about',
     crumbs: [home, { label: 'About', href: '/about/' }],
-    h1: 'About BunnyStream TV and how support works',
+    h1: 'The support team behind BunnyStream TV',
     lead: 'Who is behind BunnyStream TV? A support team that sells IPTV plans to households in the USA, Canada and Europe. This page covers what we sell, how that team works and how our name is spelled.',
     sections: [
       {
@@ -357,7 +358,7 @@ export const pages = {
           { t: 'h2', x: 'How support works' },
           { t: 'p', x: 'Support is a team that answers on WhatsApp at any hour. Articles on this site are written by the same team and signed "Support team"; we do not invent named authors. The [troubleshooting table](/support/) covers the faults we see most, and the [contact page](/contact/) says what to put in a first message.' },
           { t: 'h2', x: 'How the name is written' },
-          { t: 'p', x: 'The service is BunnyStream TV. Searchers also type BunnyStream IPTV, BunnyStream or Bunny Stream TV, and we answer to all of them. We run our own service and our own site, and our name is not connected to any other company with a similar word in its name.' },
+          { t: 'p', x: 'The service is BunnyStream TV, an [IPTV provider](/) for homes in the USA, Canada and Europe. Searchers also type BunnyStream IPTV, BunnyStream or Bunny Stream TV, and we answer to all of them. We run our own service and our own site, and our name is not connected to any other company with a similar word in its name.' },
           { t: 'p', x: 'To start, [ask for a free trial](/free-trial/) or read the [questions we hear most](/faq/).' },
         ],
       },
@@ -367,7 +368,7 @@ export const pages = {
   contact: {
     meta: 'contact',
     crumbs: [home, { label: 'Contact', href: '/contact/' }],
-    h1: 'Contact BunnyStream TV on WhatsApp',
+    h1: 'Message BunnyStream TV: what to write first',
     lead: 'The fastest way to reach BunnyStream TV is WhatsApp, at any hour. This page says what to put in the first message so the reply solves the question and not just opens a conversation.',
     sections: [
       {
@@ -378,7 +379,7 @@ export const pages = {
             'For a fault: the device, the player app, what you see on screen and when it started. A photo helps.',
             'For reseller credits: how many clients you expect and the devices they use.',
           ] },
-          { t: 'p', x: 'Before writing, check the [FAQ](/faq/) and the [symptom table](/support/); many answers are there. There is no phone number to call: all support is in WhatsApp chat.' },
+          { t: 'p', x: 'Before writing, read the [answers to common IPTV questions](/faq/) and the [symptom table](/support/); many answers are there. Reseller clients can first see how the [reseller panel for IPTV](/reseller/) counts credits. There is no phone number to call: all support is in WhatsApp chat.' },
         ],
       },
     ],

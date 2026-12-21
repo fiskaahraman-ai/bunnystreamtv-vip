@@ -6,7 +6,7 @@ export const site = {
   alternateNames: ['BunnyStream IPTV', 'BunnyStream', 'Bunny Stream TV', 'BunnyStreamTV', 'Bunnystream'],
   whatsapp: '212753936672', // only inside wa.me links, never shown as text
   published: '2026-12-18',
-  updated: '2026-12-18',
+  updated: '2026-12-21',
   facts: { channels: '40,000+', vod: '200,000+', uptime: '99.9%', refundDays: 5, lowestMonthly: '$5.75' },
 };
 

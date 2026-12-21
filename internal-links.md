@@ -229,3 +229,28 @@ Built from the final HTML (links inside <main>, outside <nav>; header, footer an
 | /setup/iptv-windows-pc/ | 3 |
 | /support/ | 19 |
 | /terms/ | 3 |
+
+## Dec 21 2026 focus keyword fix: anchors added or reworded
+Each target now has 2+ contextual inbound anchors with its focus keyword or a variant, at most one exact-match anchor per target (reordered phrases or secondary keywords are the variants).
+
+| Source | Anchor | Target | Type |
+|---|---|---|---|
+| / | IPTV compatible devices (table cell) | /devices/ | exact |
+| / | how to set up IPTV on your device | /setup/ | exact |
+| / | IPTV provider checklist | /blog/how-to-choose-an-iptv-provider/ | secondary keyword |
+| /about/ | IPTV provider | / | exact |
+| /channels/ | IPTV features that every plan holds | /features/ | exact |
+| /features/ | list of IPTV channels | /channels/ | variant |
+| /features/ | IPTV plan price | /pricing/ | variant |
+| /pricing/ | try IPTV before paying | /free-trial/ | secondary keyword |
+| /pricing/ | every IPTV plan feature | /features/ | variant |
+| /pricing/ | table of compatible IPTV devices | /devices/ | variant |
+| /support/ | VPN and IPTV speed | /blog/do-you-need-a-vpn-for-iptv/ | secondary keyword |
+| /setup/ | troubleshooting table for IPTV | /support/ | variant |
+| /free-trial/ | IPTV setup guide for your device | /setup/ | secondary keyword |
+| /free-trial/ | IPTV provider checklist | /blog/how-to-choose-an-iptv-provider/ | secondary keyword |
+| /faq/ | IPTV troubleshooting table | /support/ | exact |
+| /faq/ | IPTV reseller panel | /reseller/ | exact |
+| /contact/ | answers to common IPTV questions | /faq/ | variant |
+| /contact/ | reseller panel for IPTV | /reseller/ | variant |
+| /devices/ | Fire TV Stick guide, Google TV and Shield guide, Tizen player guide, webOS player guide, tvOS player guide, MAG portal URL guide, iPhone and iPad guide, Android tablet and phone guide, Windows player app guide, macOS player guide | the 10 guides | secondary keyword each |

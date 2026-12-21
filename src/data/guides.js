@@ -3,6 +3,7 @@
 export const guides = [
   {
     key: 'firestick',
+    updated: '2026-12-18',
     device: 'Firestick and Fire TV',
     kwTitle: 'IPTV Firestick setup',
     h1: 'IPTV Firestick setup with Downloader, step by step',
@@ -30,6 +31,7 @@ export const guides = [
   },
   {
     key: 'android-tv',
+    updated: '2026-12-18',
     device: 'Android TV and Google TV',
     kwTitle: 'IPTV Android TV setup',
     h1: 'IPTV Android TV setup: Google TV, Shield and boxes',
@@ -56,6 +58,7 @@ export const guides = [
   },
   {
     key: 'samsung-tv',
+    updated: '2026-12-18',
     device: 'Samsung TV',
     kwTitle: 'IPTV Samsung TV setup',
     h1: 'IPTV Samsung TV setup on Tizen: find a player and add your link',
@@ -82,6 +85,7 @@ export const guides = [
   },
   {
     key: 'lg-tv',
+    updated: '2026-12-18',
     device: 'LG TV',
     kwTitle: 'IPTV LG TV setup',
     h1: 'IPTV LG TV setup on webOS, from the LG Content Store',
@@ -107,6 +111,7 @@ export const guides = [
   },
   {
     key: 'apple-tv',
+    updated: '2026-12-18',
     device: 'Apple TV',
     kwTitle: 'IPTV Apple TV setup',
     h1: 'IPTV Apple TV setup on tvOS with the Siri Remote',
@@ -132,6 +137,7 @@ export const guides = [
   },
   {
     key: 'mag-box',
+    updated: '2026-12-18',
     device: 'MAG box',
     kwTitle: 'IPTV MAG box setup',
     h1: 'IPTV MAG box setup with a portal URL and your MAC address',
@@ -157,6 +163,7 @@ export const guides = [
   },
   {
     key: 'iphone',
+    updated: '2026-12-18',
     device: 'iPhone and iPad',
     kwTitle: 'IPTV iPhone setup',
     h1: 'IPTV iPhone setup for iPhone and iPad in five minutes',
@@ -182,6 +189,7 @@ export const guides = [
   },
   {
     key: 'android-phone',
+    updated: '2026-12-18',
     device: 'Android phone and tablet',
     kwTitle: 'IPTV Android phone setup',
     h1: 'IPTV Android phone setup for phones and tablets',
@@ -207,6 +215,7 @@ export const guides = [
   },
   {
     key: 'windows-pc',
+    updated: '2026-12-18',
     device: 'Windows PC',
     kwTitle: 'IPTV Windows PC setup',
     h1: 'IPTV Windows PC setup with VLC or a player app',
@@ -232,6 +241,7 @@ export const guides = [
   },
   {
     key: 'mac',
+    updated: '2026-12-18',
     device: 'Mac',
     kwTitle: 'IPTV Mac setup',
     h1: 'IPTV Mac setup on macOS with VLC or a player app',

@@ -2,7 +2,7 @@
 import { Fragment, ViewTransition, startTransition, useState } from 'react';
 import { activePlans, screenOptions, fmt, perMonth, included } from '@/config/pricing';
 import { waLink } from '@/config/site';
-import { IcTick, IcChat } from './Icons';
+import { IcTick } from './Icons';
 
 // Switching screens re-keys the cards inside <ViewTransition>: a cross-fade where supported, a plain swap elsewhere.
 const Fade = ViewTransition || Fragment;
@@ -48,7 +48,7 @@ export default function PlanCards({ id = 'plans' }) {
                   <li><IcTick width={18} height={18} />{screens} {screens === 1 ? 'screen' : 'screens'} at the same time</li>
                   {included.map((t) => <li key={t}><IcTick width={18} height={18} />{t}</li>)}
                 </ul>
-                <a className="bz-btn bz-btn--chat" href={waLink(msg)} target="_blank" rel="noopener noreferrer"><IcChat width={20} height={20} /> Order for {p.months} months</a>
+                <a className={p.recommended ? 'bz-btn bz-btn--chat' : 'bz-btn bz-btn--line'} href={waLink(msg)} target="_blank" rel="noopener noreferrer" aria-label={`Get started with the ${p.months}-month plan`}>Get started</a>
               </article>
             );
           })}
